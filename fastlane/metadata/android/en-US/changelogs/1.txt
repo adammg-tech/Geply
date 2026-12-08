@@ -1,0 +1,8 @@
+First release of Geply.
+
+• SMS-based device commands
+• Location sharing and geographic coordinates
+• Trusted-contact management
+• Device status and information commands
+• Activity and message history
+• Remote ringing functionality
