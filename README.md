@@ -226,4 +226,4 @@ Geply should only be configured and used with the knowledge and authorization of
 
 ---
 
-**Geply — Device utilities through SMS.**
+**Geply — Your location, one message away.**
