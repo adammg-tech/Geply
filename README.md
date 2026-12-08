@@ -8,11 +8,11 @@
   An Android application for location sharing and device utilities through SMS commands.
 </p>
 
-<p align="center">
-  [![Latest Release](https://img.shields.io/github/v/release/adammg-tech/Geply?style=flat-square&label=Latest%20Release)](https://github.com/adammg-tech/Geply/releases)
-  [![License](https://img.shields.io/github/license/adammg-tech/Geply?style=flat-square)](LICENSE)
-  [![GitHub Stars](https://img.shields.io/github/stars/adammg-tech/Geply?style=flat-square&label=Stars)](https://github.com/adammg-tech/Geply)
-</p>
+
+[![Latest Release](https://img.shields.io/github/v/release/adammg-tech/Geply)](https://github.com/adammg-tech/Geply/releases)
+[![Downloads](https://img.shields.io/github/downloads/adammg-tech/Geply/total)](https://github.com/adammg-tech/Geply/releases)
+[![License](https://img.shields.io/github/license/adammg-tech/Geply)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/adammg-tech/Geply)](https://github.com/adammg-tech/Geply/stargazers)
 
 Geply is an Android application that allows users to request information and perform supported device actions through SMS commands. It provides a password-protected command system, trusted-contact management, location sharing, and device status utilities.
 
