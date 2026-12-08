@@ -1,0 +1,22 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+
+-keep class com.adammg.geply.receiver.* {
+    public *;
+}
+
+-keep class com.adammg.geply.data.* {
+    public *;
+}
+
+-keep class androidx.security.crypto.** {
+    public *;
+}
+
+-keep class com.google.android.gms.location.** {
+    public *;
+}
+
+-keep class com.google.android.gms.tasks.** {
+    public *;
+}
