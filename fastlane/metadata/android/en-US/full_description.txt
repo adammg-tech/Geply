@@ -1,0 +1,50 @@
+Geply lets you request information and use supported device utilities through SMS commands.
+
+FEATURES
+
+• Password-protected SMS command system
+• Trusted-contact management
+• Current and last available location sharing
+• Geographic coordinates
+• Battery and device information
+• Wi-Fi and Bluetooth status
+• Network connectivity status
+• Activity and message history
+• Remote ringing functionality
+• Built-in command help
+
+HOW IT WORKS
+
+Commands use this format:
+
+GEPLY <password> <command>
+
+The receiving device verifies the sender and configured password before processing a supported request. The requesting contact does not need to install Geply.
+
+SUPPORTED COMMANDS
+
+LOCATE — Request the current location.
+LASTLOC — Request the last available location.
+STATUS — Check device status.
+PING — Check whether the device responds.
+HELP — Display available commands.
+BATTERY — Retrieve battery information.
+COORDS — Retrieve geographic coordinates.
+VERSION — Retrieve the Geply version.
+WIFI — Check Wi-Fi status.
+BLUETOOTH — Check Bluetooth status.
+RING — Trigger the supported ringing function.
+
+REQUIREMENTS
+
+• Android 8.0 (API 26) or later
+• SMS-capable device and carrier support for SMS features
+• Relevant Android permissions for the features you use
+
+IMPORTANT
+
+Feature availability depends on Android permissions, device settings, manufacturer restrictions, location availability, and carrier support. SMS delivery and location accuracy are not guaranteed.
+
+Use Geply only on devices you own or are authorized to manage, and share location information only with the knowledge and permission of the people involved.
+
+For details about permissions and data handling, read the privacy policy in the project repository.
