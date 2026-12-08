@@ -9,8 +9,8 @@
 </p>
 
 
-[![Latest Release](https://img.shields.io/github/v/release/adammg-tech/Geply)](https://github.com/adammg-tech/Geply/releases)
-[![Downloads](https://img.shields.io/github/downloads/adammg-tech/Geply/total)](https://github.com/adammg-tech/Geply/releases)
+[![Latest Release](https://img.shields.io/github/v/release/adammg-tech/Geply)]([https://github.com/adammg-tech/Geply/releases](https://github.com/adammg-tech/Geply/releases/tag/v1.0))
+[![Downloads](https://img.shields.io/github/downloads/adammg-tech/Geply/v1.0/total)](https://github.com/adammg-tech/Geply/releases/tag/v1.0)
 [![License](https://img.shields.io/github/license/adammg-tech/Geply)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/adammg-tech/Geply)](https://github.com/adammg-tech/Geply/stargazers)
 
