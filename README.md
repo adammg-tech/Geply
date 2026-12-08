@@ -14,6 +14,8 @@
 [![License](https://img.shields.io/github/license/adammg-tech/Geply)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/adammg-tech/Geply)](https://github.com/adammg-tech/Geply/stargazers)
 
+[![Obtainium](https://img.shields.io/badge/Obtainium-Get%20updates-blue?logo=android)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.adammg.geply%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fadammg-tech%2FGeply%22%2C%22author%22%3A%22adammg-tech%22%2C%22name%22%3A%22Geply%22%7D)
+
 Geply is an Android application that allows users to request information and perform supported device actions through SMS commands. It provides a password-protected command system, trusted-contact management, location sharing, and device status utilities.
 
 Geply is designed to work through standard SMS messaging, without requiring the other person to have Geply installed or an active mobile data connection for the command exchange.
